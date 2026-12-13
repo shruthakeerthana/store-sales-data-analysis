@@ -14,5 +14,3 @@ This repository contains all the components of my analysis, including:
     - **Product Analysis:** A look at top-selling products, category performance, and regional sales.
 
 This project was a fantastic opportunity to apply my skills in data cleaning, SQL querying, and data visualization. I'm proud of the results and believe the final dashboards provide valuable, actionable insights.
-
-Feel free to explore the code, queries, and reports. I'm always open to feedback and suggestions for improvement!
